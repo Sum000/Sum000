@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="banner.png"
+       alt="Sumit Kumar Behera - Data Engineering"
+       width="100%">
+</p>
+
 # Hey, I'm Sumit 👋
 
 ### Data Engineering | Python | SQL | PySpark | Airflow
